@@ -10,18 +10,19 @@ This study links U.S. Securities and Exchange Commission (SEC) insider-transacti
 
 ## Reported results
 
-The corrected selling-year panel includes **26,967 company-fiscal-year observations across 5,400 companies**. The future-profitability sample includes **25,147 observations across 4,976 companies**. In the future-outcome models, larger log-dollar insider sales have a positive coefficient in the firm-and-year fixed-effects specification (β = **0.002819**, *p* < .001); asset-scaled sales are not statistically significant (β = **0.007035**, *p* = .323). These are associations rather than causal or out-of-sample prediction results. See the manuscript text in [`report/`](report/); the formatted Word document has not yet been uploaded.
+The corrected selling-year panel includes **26,967 company-fiscal-year observations across 5,400 companies**. The future-profitability sample includes **25,147 observations across 4,976 companies**. In the future-outcome models, larger log-dollar insider sales have a positive coefficient in the firm-and-year fixed-effects specification (β = **0.002819**, *p* < .001); asset-scaled sales are not statistically significant (β = **0.007035**, *p* = .323). These are associations rather than causal or out-of-sample prediction results. See the [final report](report/Final_Apshana_Adhikari_Insider_Stock_Sales.docx) for the complete study.
 
 ## Contents
 
-- [`report/manuscript_text.md`](report/manuscript_text.md) — text-only archival extract of the final manuscript. The formatted Word (.docx) file must be added separately; images and layout are not preserved in the text extract.
+- [`report/Final_Apshana_Adhikari_Insider_Stock_Sales.docx`](report/Final_Apshana_Adhikari_Insider_Stock_Sales.docx) — final author-supplied Word report, with original formatting, tables and figures preserved. This is the authoritative version.
+- [`report/manuscript_text.md`](report/manuscript_text.md) — earlier text-only manuscript extract, retained for reference; the final Word report supersedes it.
 - [`scripts/step12_future_profitability.py`](scripts/step12_future_profitability.py) — future-year outcome construction and regressions using the cleaned Step 8 panel and original annual Compustat export.
 - [`scripts/step11_panel_autocorrelation.py`](scripts/step11_panel_autocorrelation.py) — supplementary panel serial-correlation diagnostic.
 - [`scripts/verify_sec_form4_transactions.py`](scripts/verify_sec_form4_transactions.py) — targeted SEC Form 4 source-verification utility.
 - [`data/README.md`](data/README.md) — required input descriptions and data-access constraints.
 - [`results/README.md`](results/README.md) — reported aggregate outcomes and reproducibility notes.
 
-**Scope of this repository:** These are the manuscript text and Python scripts available in the associated research records. Source files for earlier processing Steps 2 and 7–10, and the user's full PyCharm project, were not available to import here. They must be added separately for an end-to-end reproducible pipeline. No missing steps have been recreated or claimed to exist.
+**Scope of this repository:** These are the final report and Python scripts available in the associated research records. Source files for earlier processing Steps 2 and 7–10, and the user's full PyCharm project, were not available to import here. They must be added separately for an end-to-end reproducible pipeline. No missing steps have been recreated or claimed to exist.
 
 ## Set up
 
