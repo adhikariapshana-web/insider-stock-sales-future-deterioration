@@ -1,0 +1,40 @@
+# Python caches / virtual environments
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Research inputs and results: not cleared for redistribution
+*.csv
+*.tsv
+*.xlsx
+*.xls
+*.parquet
+*.feather
+*.pickle
+*.pkl
+*.sav
+*.dta
+*.zip
+*.7z
+*.tar.gz
+*.log
+*.sqlite
+*.db
+SEC_Insider_2015_2024/
+CORRECTED_ANALYSIS/
+STEP_12_FUTURE_PROFITABILITY/
+raw/
+restricted_data/
+
+# Local/IDE/OS
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+.env
+.env.*
+*.key
+*credentials*
